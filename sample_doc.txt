@@ -1,0 +1,11 @@
+﻿# Autonomous AI Agents Overview
+
+Autonomous agents use Large Language Models as their core controller to solve complex tasks. Instead of just generating text, the agent plans actions, maintains memory, and executes tools in an environment.
+
+## Memory Architecture
+An agent system typically divides memory into two categories:
+1. Short-Term Memory: Utilizes in-context learning within the LLM's finite context window. It tracks immediate dialogue and recent actions.
+2. Long-Term Memory: Relies on an external vector database. It allows the agent to recall infinite past experiences over long periods using fast similarity search.
+
+## Tool Use and External Execution
+When an agent lacks knowledge in its model weights or needs to perform exact calculations, it calls external tools. Common tools include web search APIs, Python code interpreters, calculators, and database connectors.
